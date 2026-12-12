@@ -2,7 +2,7 @@
 
 A small voice tutor I made. It teaches you ten words that come up at work and gets you to use each one out loud.
 
-Try it here: https://wordy-tutor.netlify.app (Chrome or Edge, with your mic on)
+The live demo has been taken down, but it runs locally in a minute (see the end of this page). Use Chrome or Edge with your mic on.
 
 ## What it does
 
